@@ -1,8 +1,2 @@
 #!/bin/bash
-mkdir -p welcome/to/school >> 17-tree
-echo mkdir -p welcome/to/school
-mkdir -p welcome/to/school >> 17-tree
-
-
-echo mkdir -p welcome/to/school
 mkdir -p welcome/to/school
