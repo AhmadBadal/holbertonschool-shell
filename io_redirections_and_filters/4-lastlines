@@ -1,2 +1,3 @@
 #!/bin/bash
 tile -n 10 4-lastlines
+tail -n 10 /etc/passwd
